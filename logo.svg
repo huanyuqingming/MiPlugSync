@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 228" role="img" aria-label="Laptop Infinity Power Logo - Centered Crossing Midnight Mode">
+  <defs>
+    <!-- Clip path confining the logo and ambient glow strictly inside the rounded square -->
+    <clipPath id="roundedSquareClip">
+      <rect x="2" y="2" width="224" height="224" rx="50" ry="50"/>
+    </clipPath>
+
+    <!-- Deep midnight navy-slate background gradient -->
+    <linearGradient id="darkCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#17243d"/>
+      <stop offset="52%" stop-color="#0e1729"/>
+      <stop offset="100%" stop-color="#080e1a"/>
+    </linearGradient>
+
+    <!-- Cool metallic hairline rim highlight for dark-mode depth -->
+    <linearGradient id="cardBorderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#476691" stop-opacity="0.75"/>
+      <stop offset="45%" stop-color="#243754" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#162338" stop-opacity="0.8"/>
+    </linearGradient>
+
+    <!-- Subtle cool radial ambient glow behind the mark -->
+    <radialGradient id="ambientGlowLeft" cx="30%" cy="52%" r="42%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ambientGlowRight" cx="70%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Luminous cool-tone gradient spanning exact icon bounds x=28..200 -->
+    <linearGradient id="brandGrad" gradientUnits="userSpaceOnUse" x1="28" y1="116" x2="200" y2="112">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="35%" stop-color="#3898ff"/>
+      <stop offset="62%" stop-color="#22b8e8"/>
+      <stop offset="85%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#67e8f9"/>
+    </linearGradient>
+
+    <!-- Frosted ice-white cool gradient in userSpaceOnUse so vertical line renders crisply -->
+    <linearGradient id="powerStrokeGrad" gradientUnits="userSpaceOnUse" x1="161.92" y1="95" x2="161.92" y2="129">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle pure-vector outer elevation shadow -->
+  <rect x="1" y="3" width="226" height="225" rx="51" ry="51" fill="#020617" fill-opacity="0.12"/>
+  <rect x="2" y="3" width="224" height="224" rx="50" ry="50" fill="#020617" fill-opacity="0.16"/>
+
+  <!-- Midnight dark-mode rounded-square container (x=2..226, y=2..226, center=114,114) -->
+  <rect
+    x="2"
+    y="2"
+    width="224"
+    height="224"
+    rx="50"
+    ry="50"
+    fill="url(#darkCardBg)"
+    stroke="url(#cardBorderGrad)"
+    stroke-width="1.4"
+  />
+
+  <!-- Ambient glow + logo clipped inside the rounded square (center crossing = 114,114) -->
+  <g clip-path="url(#roundedSquareClip)">
+    <rect x="2" y="2" width="224" height="224" fill="url(#ambientGlowLeft)"/>
+    <rect x="2" y="2" width="224" height="224" fill="url(#ambientGlowRight)"/>
+
+    <!-- Laptop screen frame + 45-deg infinity ribbon through (114,114) + right circular loop -->
+    <path
+      d="M 90.04 90.04
+         Q 86.50 86.50 81.50 86.50
+         L 46.40 86.50
+         A 9.0 9.0 0 0 0 37.40 95.50
+         L 37.40 132.50
+         A 5.0 5.0 0 0 0 42.40 137.50
+         L 81.50 137.50
+         Q 90.50 137.50 96.86 131.14
+         L 137.96 90.04
+         A 33.88 33.88 0 1 1 137.96 137.96"
+      fill="none"
+      stroke="url(#brandGrad)"
+      stroke-width="8.4"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+
+    <!-- Four collinear diagonal dots symmetrically flanking the exact center (114,114) -->
+    <circle cx="98.5" cy="98.5" r="4.0" fill="url(#brandGrad)"/>
+    <circle cx="105.8" cy="105.8" r="4.0" fill="url(#brandGrad)"/>
+    <circle cx="122.2" cy="122.2" r="4.0" fill="url(#brandGrad)"/>
+    <circle cx="129.5" cy="129.5" r="4.0" fill="url(#brandGrad)"/>
+
+    <!-- Laptop keyboard base / deck -->
+    <path
+      d="M 30.0 145.2
+         L 54.5 145.2
+         Q 56.0 145.2 56.6 146.4
+         Q 57.1 147.5 58.4 147.5
+         L 67.6 147.5
+         Q 68.9 147.5 69.4 146.4
+         Q 70.0 145.2 71.5 145.2
+         L 96.0 145.2
+         Q 98.0 145.2 98.0 147.0
+         L 98.0 147.4
+         Q 98.0 152.8 92.0 152.8
+         L 34.0 152.8
+         Q 28.0 152.8 28.0 147.4
+         L 28.0 147.0
+         Q 28.0 145.2 30.0 145.2 Z"
+      fill="url(#brandGrad)"
+    />
+
+    <!-- Clean hollow power button centered in right circular loop (161.92, 114.0) -->
+    <g id="power-button">
+      <!-- Open outer ring (top gap +/- 35 deg around vertical stem) -->
+      <path
+        d="M 170.29 102.04 A 14.6 14.6 0 1 1 153.55 102.04"
+        fill="none"
+        stroke="url(#powerStrokeGrad)"
+        stroke-width="4.4"
+        stroke-linecap="round"
+      />
+      <!-- Vertical power stem -->
+      <line
+        x1="161.92"
+        y1="96.0"
+        x2="161.92"
+        y2="111.8"
+        stroke="url(#powerStrokeGrad)"
+        stroke-width="4.4"
+        stroke-linecap="round"
+      />
+    </g>
+  </g>
+</svg>

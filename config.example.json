@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "mode": "local",
+  "dry_run": false,
+  "plug": {
+    "ip": "",
+    "token": "",
+    "model": "cuco.plug.v3",
+    "request_timeout_seconds": 1.8
+  },
+  "network": {
+    "retry_initial_seconds": 1.0,
+    "retry_max_seconds": 2.0,
+    "retry_total_seconds": 60.0
+  },
+  "shutdown": {
+    "total_budget_seconds": 2.5,
+    "service_outer_timeout_seconds": 4.0,
+    "restart_event_query_seconds": 0.2,
+    "restart_event_lookback_seconds": 10.0,
+    "unknown_restart_policy": "power_off",
+    "battery_min_percent": 15,
+    "respond_to_resume": true,
+    "power_off_on_suspend": false
+  },
+  "cloud": {
+    "username": "",
+    "password": "",
+    "region": "cn",
+    "device_id": "",
+    "request_timeout_seconds": 3.0
+  }
+}

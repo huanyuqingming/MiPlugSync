@@ -1,0 +1,17 @@
+[project]
+name = "miplug-sync"
+version = "0.1.0"
+description = "Synchronize a Windows PC's power state with a Mijia smart plug over local MIoT."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "huanyuqingming" }]
+
+[project.urls]
+Homepage = "https://github.com/huanyuqingming/MiPlugSync"
+Repository = "https://github.com/huanyuqingming/MiPlugSync"
+Issues = "https://github.com/huanyuqingming/MiPlugSync/issues"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

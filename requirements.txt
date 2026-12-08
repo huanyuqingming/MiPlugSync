@@ -1,0 +1,18 @@
+# python-miio itself is installed separately with --no-deps by install.ps1.
+# Its netifaces dependency is only used by the firmware updater, which this
+# project does not use. Omitting it avoids requiring Visual C++ Build Tools.
+PyYAML>=5,<7
+android_backup>=0,<1
+appdirs>=1,<2
+attrs
+click>=8
+construct>=2.10.56,<3.0.0
+croniter>=1
+cryptography>=35
+defusedxml>=0,<1
+micloud
+pytz
+tqdm>=4,<5
+zeroconf>=0,<1
+pywin32>=306
+requests>=2.31
